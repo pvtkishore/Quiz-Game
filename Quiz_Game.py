@@ -39,11 +39,6 @@ def quiz():
 
     print("\nYour Final Score is:",score , "/5")
 
-
-
-
-
-
 def main():
     while True:
         print("--------Quiz Game--------")
@@ -57,7 +52,5 @@ def main():
                 print("ThankYou for Playing!")
             case _:
                 print("Invaild choice.Try again.")
-
-
 
 main()
